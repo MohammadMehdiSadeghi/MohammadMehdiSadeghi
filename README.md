@@ -8,7 +8,7 @@
 <div align="center">
 
 <a href="https://mohammad-mehdi-sadeghi.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=40&v=2&lines=Front-end+Developer;React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;Learning+Backend+%26+Software+Architecture" alt="Front-end Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=40&v=2&lines=Full-Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript;Express+%C2%B7+PostgreSQL+%C2%B7+Tailwind+CSS" alt="Full-Stack Developer" />
 </a>
 
 </div>
@@ -21,12 +21,12 @@
 
 ## <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/user.svg?v=2" width="33" height="33" align="absmiddle" /> About Me
 
-- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/code.svg?v=2" width="25" height="25" align="absmiddle" /> I build modern, responsive web apps with **HTML, CSS, JavaScript, React and WordPress**
+- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/code.svg?v=2" width="25" height="25" align="absmiddle" /> I build end-to-end web apps with **React, Next.js, TypeScript, Node.js, Express and PostgreSQL**
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/rocket.svg?v=2" width="25" height="25" align="absmiddle" /> I've worked on **educational platforms, startup projects and business websites**, focusing on clean code and performance
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/target.svg?v=2" width="25" height="25" align="absmiddle" /> I like shipping real projects that solve practical problems
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/bot.svg?v=2" width="25" height="25" align="absmiddle" /> I use **AI-powered tools** to speed up my developer workflow
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/graduation.svg?v=2" width="25" height="25" align="absmiddle" /> Student at **Rokad Startup School** (Web Design & Development)
-- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/trending.svg?v=2" width="25" height="25" align="absmiddle" /> Currently learning **backend development & software architecture** on the road to full-stack
+- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/trending.svg?v=2" width="25" height="25" align="absmiddle" /> Building **REST APIs, authentication and database schemas** with Node.js, Express and PostgreSQL
 
 <div align="center">
 
@@ -50,12 +50,12 @@
       <sub>HTML5 · CSS3 · JavaScript (ES6+) · TypeScript</sub>
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=react,tailwind,vite,framer&perline=4" /><br/>
-      <sub>React · Tailwind CSS · Vite · Framer Motion</sub>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,framer&perline=5" /><br/>
+      <sub>React · Next.js · Tailwind CSS · Vite · Framer Motion</sub>
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=wordpress,git,github,vercel,figma&perline=5" /><br/>
-      <sub>WordPress · Git · GitHub · Vercel · Figma</sub>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,wordpress,git,vercel&perline=4" /><br/>
+      <sub>Node.js · Express · PostgreSQL · Supabase · WordPress · Git · Vercel</sub>
     </td>
   </tr>
 </table>
@@ -70,8 +70,8 @@
 
 ## <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/briefcase.svg?v=2" width="33" height="33" align="absmiddle" /> Experience
 
-- **Frontend Developer** at **Rokad Studio** (April 2026 – Present)
-  Developing modern, responsive, and interactive user interfaces using React.js, Next.js, TypeScript, and Tailwind CSS. Collaborating on web applications, design systems, and frontend optimization.
+- **Full-Stack Developer** at **Rokad Studio** (April 2026 – Present)
+  Building full-stack web applications with React.js, Next.js, TypeScript, Tailwind CSS, Node.js and Express — from interfaces and design systems to REST APIs and databases.
 
 [Full experience on LinkedIn →](https://www.linkedin.com/in/mohammad-mehdi-sadeghi/)
 
@@ -120,18 +120,23 @@
 ```javascript
 const developer = {
   name: "Mohammad Mehdi Sadeghi",
-  role: "Front-end developer",
+  role: "Full-Stack developer",
   skills: [
     "HTML",
     "CSS",
     "JavaScript",
-    "React",
-    "Tailwind CSS",
     "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "Supabase",
     "WordPress",
   ],
-  learning: ["Backend", "Software Architecture"],
-  focus: "Clean code & performance optimization",
+  learning: ["Software Architecture", "DevOps"],
+  focus: "Clean code, API design & performance optimization",
 };
 ```
 
