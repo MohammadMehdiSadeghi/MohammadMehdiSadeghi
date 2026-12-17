@@ -42,7 +42,7 @@
   <tr>
     <td align="center" width="33%"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/file-code.svg?v=2" width="23" height="23" align="absmiddle" /> <b>Languages</b></td>
     <td align="center" width="34%"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/layers.svg?v=2" width="23" height="23" align="absmiddle" /> <b>Frameworks & Libraries</b></td>
-    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/wrench.svg?v=2" width="23" height="23" align="absmiddle" /> <b>Tools & Platforms</b></td>
+    <td align="center" width="33%"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/wrench.svg?v=2" width="23" height="23" align="absmiddle" /> <b>Back-end & Tools</b></td>
   </tr>
   <tr>
     <td align="center">
