@@ -8,7 +8,7 @@
 <div align="center">
 
 <a href="https://mohammad-mehdi-sadeghi.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=40&v=2&lines=Full-Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript;Express+%C2%B7+Supabase+%C2%B7+Tailwind+CSS" alt="Full-Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=40&v=2&lines=Full-Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript;Express+%C2%B7+Tailwind+CSS" alt="Full-Stack Developer" />
 </a>
 
 </div>
@@ -21,12 +21,12 @@
 
 ## <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/user.svg?v=2" width="33" height="33" align="absmiddle" /> About Me
 
-- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/code.svg?v=2" width="25" height="25" align="absmiddle" /> I build end-to-end web apps with **React, Next.js, TypeScript, Node.js, Express and Supabase**
+- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/code.svg?v=2" width="25" height="25" align="absmiddle" /> I build end-to-end web apps with **React, Next.js, TypeScript, Node.js and Express**
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/rocket.svg?v=2" width="25" height="25" align="absmiddle" /> I've worked on **educational platforms, startup projects and business websites**, focusing on clean code and performance
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/target.svg?v=2" width="25" height="25" align="absmiddle" /> I like shipping real projects that solve practical problems
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/bot.svg?v=2" width="25" height="25" align="absmiddle" /> I use **AI-powered tools** to speed up my developer workflow
 - <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/graduation.svg?v=2" width="25" height="25" align="absmiddle" /> Student at **Rokad Startup School** (Web Design & Development)
-- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/trending.svg?v=2" width="25" height="25" align="absmiddle" /> Building **REST APIs, authentication and database schemas** with Node.js, Express and Supabase
+- <img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/icons-tile/trending.svg?v=2" width="25" height="25" align="absmiddle" /> Building **REST APIs, authentication and database schemas** with Node.js and Express
 
 <div align="center">
 
@@ -54,8 +54,8 @@
       <sub>React · Next.js · Tailwind CSS · Vite · Framer Motion</sub>
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,wordpress,git,vercel&perline=4" /><br/>
-      <sub>Node.js · Express · Supabase · WordPress · Git · Vercel</sub>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,wordpress,git,vercel&perline=5" /><br/>
+      <sub>Node.js · Express · WordPress · Git · Vercel</sub>
     </td>
   </tr>
 </table>
@@ -131,7 +131,6 @@ const developer = {
     "Tailwind CSS",
     "Node.js",
     "Express",
-    "Supabase",
     "WordPress",
   ],
   learning: ["Software Architecture", "DevOps"],
