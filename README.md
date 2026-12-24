@@ -86,10 +86,10 @@
 <div align="center">
 
 <a href="https://mohammad-mehdi-sadeghi.vercel.app/" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/personal-website.svg?v=1" width="49%" alt="Personal Website" /></a>
-<a href="https://github.com/MohammadMehdiSadeghi/DirectPass" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/directpass.svg?v=1" width="49%" alt="DirectPass" /></a>
+<a href="https://github.com/MohammadMehdiSadeghi/DirectPass" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/directpass.svg?v=2" width="49%" alt="DirectPass" /></a>
 <a href="https://github.com/MohammadMehdiSadeghi/NetBridge" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/netbridge.svg?v=1" width="49%" alt="NetBridge" /></a>
 <a href="https://github.com/MohammadMehdiSadeghi/CacheCleaner" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/cachecleaner.svg?v=1" width="49%" alt="CacheCleaner" /></a>
-<a href="https://github.com/MohammadMehdiSadeghi/work-buddy-rtl" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/workbuddy-rtl.svg?v=2" width="49%" alt="WorkBuddy RTL" /></a>
+<a href="https://github.com/MohammadMehdiSadeghi/work-buddy-rtl" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/workbuddy-rtl.svg?v=3" width="49%" alt="WorkBuddy RTL" /></a>
 
 </div>
 
