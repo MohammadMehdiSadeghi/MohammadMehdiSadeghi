@@ -5,7 +5,7 @@
       <stop offset="1" stop-color="#4F46E5"/>
     </linearGradient>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#161B26"/>
+      <stop offset="0" stop-color="#151A24"/>
       <stop offset="1" stop-color="#0D1117"/>
     </linearGradient>
     <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
@@ -16,55 +16,36 @@
 
   <rect x="0.5" y="0.5" width="439" height="171" rx="18" fill="url(#bg)" stroke="url(#bd)"/>
 
-  <!-- icon tile: DirectPass mark (shield + key) -->
-  <g transform="translate(24,24) scale(0.6875)">
-    <defs>
-      <linearGradient id="dpTile" x1="0.05" y1="0" x2="0.95" y2="1">
-        <stop offset="0%" stop-color="#2C7CFC"/>
-        <stop offset="52%" stop-color="#1B3FB0"/>
-        <stop offset="100%" stop-color="#6C2BD9"/>
-      </linearGradient>
-      <linearGradient id="dpShield" x1="0.1" y1="0" x2="0.9" y2="1">
-        <stop offset="0%" stop-color="#6FEEFF"/>
-        <stop offset="45%" stop-color="#2E9BF0"/>
-        <stop offset="100%" stop-color="#173A96"/>
-      </linearGradient>
-      <linearGradient id="dpRim" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#9BF2FF"/>
-        <stop offset="55%" stop-color="#4FB4FF"/>
-        <stop offset="100%" stop-color="#C77BFF"/>
-      </linearGradient>
-    </defs>
-    <path d="M16 2 H48 A14 14 0 0 1 62 16 V48 A14 14 0 0 1 48 62 H16 A14 14 0 0 1 2 48 V16 A14 14 0 0 1 16 2 Z" fill="url(#dpTile)"/>
-    <path d="M16 2 H48 A14 14 0 0 1 62 16 V48 A14 14 0 0 1 48 62 H16 A14 14 0 0 1 2 48 V16 A14 14 0 0 1 16 2 Z" fill="none" stroke="url(#dpRim)" stroke-width="1.8"/>
-    <path d="M32 9 C38 13.6 45.2 16 53 17.4 V31 C53 44 44 50.5 32 56 C20 50.5 11 44 11 31 V17.4 C18.8 16 26 13.6 32 9 Z" fill="url(#dpShield)"/>
-    <path fill="#FFFFFF" fill-rule="evenodd" d="M32 20 A7 7 0 1 1 31.97 20 Z M32 24.4 A2.6 2.6 0 1 0 32.03 24.4 Z"/>
-    <rect x="29.6" y="33" width="4.8" height="17" rx="1.9" fill="#FFFFFF"/>
-    <rect x="33.8" y="42" width="6.6" height="5.2" rx="1.8" fill="#FFFFFF"/>
+  <!-- icon tile -->
+  <rect x="24" y="24" width="44" height="44" rx="12" fill="url(#t)"/>
+  <g transform="translate(34,34)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+    <circle cx="12" cy="10.4" r="1.9"/>
+    <path d="M12 12.3v3.4"/>
   </g>
 
   <!-- title + subtitle -->
-  <text x="84" y="50" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">DirectPass</text>
-  <text x="84" y="70" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#8B93A7">Source code</text>
+  <text x="83" y="48" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="-0.2">DirectPass</text>
+  <text x="83" y="64" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#8B949E">Source code</text>
 
   <!-- code button -->
-  <rect x="330" y="27" width="86" height="31" rx="15.5" fill="url(#t)"/>
-  <text x="363" y="47" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="0.6" text-anchor="middle">CODE</text>
-  <g transform="translate(392,36)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="335.5" y="30" width="80" height="29.5" rx="14.75" fill="url(#t)"/>
+  <text x="368.5" y="49" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8" text-anchor="middle">CODE</text>
+  <g transform="translate(387.9,34.7) scale(0.84)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
     <path d="M7 17 17 7"/>
     <path d="M7 7h10v10"/>
   </g>
 
   <!-- tags -->
-  <rect x="24" y="101" width="62" height="31" rx="15.5" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="55" y="121" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#B9BFCB" text-anchor="middle">C#</text>
+  <rect x="24" y="95.5" width="48" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="48" y="111.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#C4B5FD" text-anchor="middle">C#</text>
 
-  <rect x="98" y="101" width="68" height="31" rx="15.5" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="132" y="121" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#B9BFCB" text-anchor="middle">.NET</text>
+  <rect x="80.5" y="95.5" width="52" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="106.5" y="111.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#C4B5FD" text-anchor="middle">.NET</text>
 
-  <rect x="178" y="101" width="98" height="31" rx="15.5" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="227" y="121" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#B9BFCB" text-anchor="middle">WinDivert</text>
+  <rect x="141" y="95.5" width="82" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="182" y="111.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#C4B5FD" text-anchor="middle">WinDivert</text>
 
-  <rect x="288" y="101" width="78" height="31" rx="15.5" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <text x="327" y="121" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#B9BFCB" text-anchor="middle">Python</text>
+  <rect x="231.5" y="95.5" width="66" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="264.5" y="111.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#C4B5FD" text-anchor="middle">Python</text>
 </svg>
