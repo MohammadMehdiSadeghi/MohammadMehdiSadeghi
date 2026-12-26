@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="172" viewBox="0 0 440 172" role="img" aria-label="regexkit-js">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151A24"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="439" height="171" rx="18" fill="url(#bg)" stroke="url(#bd)"/>
+
+  <!-- icon tile -->
+  <rect x="24" y="24" width="44" height="44" rx="12" fill="url(#t)"/>
+  <g transform="translate(34,34)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.5 7 4 12l4.5 5"/>
+    <path d="M15.5 7 20 12l-4.5 5"/>
+    <circle cx="10.4" cy="13.9" r="1" fill="#fff" stroke="none"/>
+    <path d="M13.6 10.4v3.6M12 11.6l3.2 1.8M15.2 11.6l-3.2 1.8"/>
+  </g>
+
+  <!-- title + subtitle -->
+  <text x="83" y="48" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="-0.2">regexkit-js</text>
+  <text x="83" y="64" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#8B949E">Source code</text>
+
+  <!-- code button -->
+  <rect x="335.5" y="30" width="80" height="29.5" rx="14.75" fill="url(#t)"/>
+  <text x="368.5" y="49" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.8" text-anchor="middle">CODE</text>
+  <g transform="translate(387.9,34.7) scale(0.84)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17 17 7"/>
+    <path d="M7 7h10v10"/>
+  </g>
+
+  <!-- tags -->
+  <rect x="24" y="95.5" width="84" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="66" y="111.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#C4B5FD" text-anchor="middle">TypeScript</text>
+
+  <rect x="116.5" y="95.5" width="60" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="146.5" y="111.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#C4B5FD" text-anchor="middle">Regex</text>
+
+  <rect x="185" y="95.5" width="82" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="226" y="111.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#C4B5FD" text-anchor="middle">Validation</text>
+</svg>
