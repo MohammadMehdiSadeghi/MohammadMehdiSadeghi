@@ -90,7 +90,7 @@
 <a href="https://github.com/MohammadMehdiSadeghi/NetBridge" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/netbridge.svg?v=1" width="49%" alt="NetBridge" /></a>
 <a href="https://github.com/MohammadMehdiSadeghi/CacheCleaner" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/cachecleaner.svg?v=1" width="49%" alt="CacheCleaner" /></a>
 <a href="https://github.com/MohammadMehdiSadeghi/work-buddy-rtl" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/workbuddy-rtl.svg?v=3" width="49%" alt="WorkBuddy RTL" /></a>
-<a href="https://github.com/MohammadMehdiSadeghi/regkit" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/regkit.svg?v=1" width="49%" alt="regkit" /></a>
+<a href="https://github.com/MohammadMehdiSadeghi/regexkit-js" target="_blank"><img src="https://raw.githubusercontent.com/MohammadMehdiSadeghi/profile-readme/main/assets/cards/regexkit-js.svg?v=1" width="49%" alt="regexkit-js" /></a>
 
 </div>
 
